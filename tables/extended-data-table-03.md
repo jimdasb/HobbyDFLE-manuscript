@@ -1,0 +1,14 @@
+# Extended Data Table 3 \| Cohort-specific differences in disability-free life expectancy at age 65 associated with hobby engagement
+
+| **Cohort**                              | **Women, relative to observed engagement** | **Women, relative to no engagement** | **Men, relative to observed engagement** | **Men, relative to no engagement** |
+|-----------------------------------------|--------------------------------------------|--------------------------------------|------------------------------------------|------------------------------------|
+| HRS (United States)                     | 0.84 (0.60–1.09)                           | 1.53 (1.09–1.97)                     | 0.65 (0.45–0.86)                         | 1.40 (0.98–1.83)                   |
+| ELSA (England)                          | 0.37 (0.12–0.63)                           | 1.25 (0.47–2.03)                     | 0.34 (0.14–0.54)                         | 1.29 (0.59–1.99)                   |
+| SHARE (Europe)                          | 0.36 (0.31–0.42)                           | 1.59 (1.35–1.84)                     | 0.33 (0.27–0.38)                         | 1.48 (1.24–1.71)                   |
+| CHARLS (China)                          | 1.64 (0.82–2.46)                           | 2.01 (1.03–3.00)                     | 1.50 (0.87–2.13)                         | 2.05 (1.20–2.90)                   |
+| Pooled, four primary cohorts            | 0.69 (−0.13 to 1.52)                       | 1.57 (1.34–1.81)                     | 0.63 (−0.16 to 1.42)                     | 1.48 (1.21–1.74)                   |
+| KLoSA (South Korea)†                    | 1.56 (1.25–1.87)                           | 3.21 (2.60–3.81)                     | 0.96 (0.78–1.15)                         | 2.83 (2.32–3.35)                   |
+| MHAS (Mexico)†                          | 1.11 (0.83–1.38)                           | 1.94 (1.47–2.42)                     | 1.19 (0.86–1.52)                         | 1.80 (1.32–2.28)                   |
+| Pooled, four primary cohorts and KLoSA† | 0.90 (0.15–1.65)                           | 1.91 (0.95–2.87)                     | 0.70 (0.14–1.25)                         | 1.80 (1.00–2.60)                   |
+
+Values are differences in years (95% CI) between universal engagement and observed engagement (natural course) or no engagement. Cohort-specific CIs are the estimate ± 1.96 × standard error. Pooled estimates are from random-effects meta-analysis (restricted maximum likelihood with Knapp–Hartung adjustment). Within the primary analysis, I² was 93–96% relative to observed engagement and 0% relative to no engagement; with KLoSA added, I² for universal versus no engagement was 86–88%. †Did not meet the pre-specified mortality check; shown for comparison and not included in the primary analysis. An analysis with a narrower KLoSA exposure definition is reported in Supplementary Note 1.
